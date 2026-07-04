@@ -1,0 +1,9 @@
+Pemrograman;4
+Matematika;2
+Dongeng;3
+Cerita Rakyat;5
+Novel;6
+Bahasa Indonesia;3
+Kimia;1
+Keluarga;3
+Fun Fiction;3
